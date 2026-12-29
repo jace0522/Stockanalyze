@@ -3125,7 +3125,7 @@
   "QQQ": "QQQ",
   "SPY": "SPY"
  },
- "last_daily": 1798250905.978879,
+ "last_daily": 1798517508.2261286,
  "naver": {
   "AAPL": "AAPL.O",
   "MSFT": "MSFT.O",
@@ -3188,7 +3188,7 @@
   }
  },
  "earnings": {
-  "_fetched": "2026-12-25"
+  "_fetched": "2026-12-28"
  },
  "earnings_alerted": {
   "NVDA": "2026-11-17",
@@ -3206,39 +3206,39 @@
   {
    "code": ".VIX",
    "label": "공포지수",
-   "value": 14.82,
-   "change": -5.48,
-   "mood": "잠잠함"
+   "value": 15.43,
+   "change": 4.12,
+   "mood": "보통"
   },
   {
    "code": ".IXIC",
    "label": "나스닥",
-   "value": 25187.15,
-   "change": 0.63
+   "value": 25090.63,
+   "change": -0.38
   },
   {
    "code": ".DJI",
    "label": "다우",
-   "value": 50539.15,
-   "change": 0.86
+   "value": 50481.92,
+   "change": -0.11
   },
   {
    "code": "KOSPI",
    "label": "코스피",
-   "value": 5246.43,
-   "change": 0.44
+   "value": 5210.95,
+   "change": 1.4
   },
   {
    "code": "KOSDAQ",
    "label": "코스닥",
-   "value": 737.23,
-   "change": -0.45
+   "value": 754.09,
+   "change": 2.22
   },
   {
    "code": "FX_USDKRW",
    "label": "원달러",
-   "value": 1340.2,
-   "change": 0.13
+   "value": 1333.2,
+   "change": -0.51
   }
  ],
  "tg_offset": 975795672
