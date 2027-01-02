@@ -3125,7 +3125,7 @@
   "QQQ": "QQQ",
   "SPY": "SPY"
  },
- "last_daily": 1798770854.0631826,
+ "last_daily": 1798857128.23598,
  "naver": {
   "AAPL": "AAPL.O",
   "MSFT": "MSFT.O",
@@ -3188,7 +3188,7 @@
   }
  },
  "earnings": {
-  "_fetched": "2026-12-31"
+  "_fetched": "2027-01-01"
  },
  "earnings_alerted": {
   "NVDA": "2026-11-17",
@@ -3237,8 +3237,8 @@
   {
    "code": "FX_USDKRW",
    "label": "원달러",
-   "value": 1333.0,
-   "change": -0.26
+   "value": 1335.0,
+   "change": -0.11
   }
  ],
  "tg_offset": 975795672
